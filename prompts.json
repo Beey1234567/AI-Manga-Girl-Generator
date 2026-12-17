@@ -1,0 +1,69 @@
+{
+  "name": "AI Manga Girl Generator: picture requests in manga styles",
+  "note": "Every character is a fictional adult (25+). No school settings, school uniforms or childlike looks, and no real, identifiable people.",
+  "fixed": {
+    "character": "a mature adult woman (25+)"
+  },
+  "templates": {
+    "picture": "{style}, {shot} of {character}, {archetype}, {pose}, wearing {outfit}, {place}, {light}"
+  },
+  "slots": {
+    "style": [
+      "black and white manga panel, screentone shading, ink lines",
+      "detailed seinen ink style, dramatic shadows",
+      "full-colour webtoon style, clean lineart, soft gradients",
+      "90s anime cel look, film grain, muted colours",
+      "anime key visual, vivid colours, cinematic lighting",
+      "manga volume cover composition, bold pose, plain background"
+    ],
+    "archetype": [
+      "a sharp-tongued tsundere with a high ponytail",
+      "a calm kuudere with long straight black hair",
+      "a teasing onee-san with wavy hair and glasses",
+      "a loud fashion-obsessed gyaru with bleached hair",
+      "a proud dark elf ranger with silver hair",
+      "a commanding demon queen with curved horns",
+      "a tired idol after a long concert"
+    ],
+    "shot": [
+      "close-up portrait",
+      "medium shot",
+      "full-body shot",
+      "over-the-shoulder shot",
+      "low-angle shot"
+    ],
+    "pose": [
+      "leaning on a rooftop rail",
+      "sitting on a windowsill",
+      "walking through the rain with an umbrella",
+      "looking back over her shoulder",
+      "crossing her arms with a smirk",
+      "stretching after a long day"
+    ],
+    "outfit": [
+      "a long black coat",
+      "a leather jacket over a red top",
+      "an elegant evening dress",
+      "an oversized hoodie",
+      "light fantasy armour",
+      "a sequined stage outfit"
+    ],
+    "place": [
+      "a city rooftop at night",
+      "a neon-lit alley in the rain",
+      "a quiet library",
+      "a throne room with crimson banners",
+      "a backstage dressing room",
+      "a train platform at dusk"
+    ],
+    "light": [
+      "soft window light",
+      "golden hour light",
+      "moonlight",
+      "rim light from neon signs",
+      "warm candlelight",
+      "dramatic spotlight",
+      "neon pink rim light"
+    ]
+  }
+}
